@@ -12,6 +12,10 @@ A 2D rigid-body simulation of a square jack bouncing inside a cup that is being 
 - **Impacts:** Each corner of the jack must stay inside the cup walls (16 constraints). When a constraint is hit, the velocities are updated using conservation of momentum and the Hamiltonian.
 - **Simulation:** RK4 integration with impact detection, then a Plotly animation.
 
+## Demo
+
+https://github.com/user-attachments/assets/359654b3-e84c-4a63-aad0-f69c3bb873d9
+
 ## Files
 
 | File | Description |
